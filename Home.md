@@ -12,6 +12,10 @@ The Kickerbox does the following
 1. Provides fine control of motor effort and speed
 1. Provides information to the user (about motor percentage, or current draw or whatever)
 
-#Project Links
-##2021 Iteration Links
+***
+
+# Project Links 
+
+## 2021 Iteration Links
 1. [Pinouts](https://github.com/Team3176/kickerbox/wiki/Arduino-Pinouts)
+***
