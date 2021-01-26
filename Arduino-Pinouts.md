@@ -20,8 +20,8 @@ This table describes the pins on the digital side of the arduino
 | Digital 9  |LCD Display| Enable |
 | Digital 10  |LCD Display  |Backlit Control  |
 | Digital 11  |Motor Controller 2   | PWM OUT to the Secondary Motor Controller |
-| Digital 12  |   |  |
-| Digital 13  |   |  |
+| Digital 12  |Button/Estop | Pull-Up, High = Quiescent, Low = Change State |
+| Digital 13  |Button/Pause | Pull-Up, High = Quiescent, Low = Change State|
 | DIO GND  |   |  |
 | DIO AREF  |   |  |
 
